@@ -27,7 +27,7 @@ def traversal(root_dir, depth):
             #abs_url = WIKI_URL + file_path[1:]
             abs_url = WIKI_URL + "/" + name
             #urlencoding = abs_url
-            urlencoding = urllib.quote_plus(abs_url)
+            encoded_url = WIKI_URL + "/" + urllib.quote_plus(name) 
             
             #sys.stdout.write("* [" + file_name + "](" + WIKI_URL + urlencoding + ")\n")
             #sys.stdout.write("* [" + file_name + "](" + urlencoding + ")\n")
