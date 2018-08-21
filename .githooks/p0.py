@@ -35,8 +35,8 @@ def traversal(root_dir, depth):
             sub_dir_path = os.path.join(root_dir, sub_dir_name)
             
             for i in range(0,depth): sys.stdout.write("\t")
-            abs_url = WIKI_URL + sub_dir_path[1:]
-            urlencoding = abs_url 
+            #abs_url = WIKI_URL + sub_dir_path[1:]
+            #urlencoding = abs_url 
             #print '* [' + subdirname + '](WIKI_URL/' + urlencoding + ')'
             #sys.stdout.write("* [" + sub_dir_name + "](" + urlencoding + ")\n")
             #name, ext = os.path.splitext(sub_dir_name)
