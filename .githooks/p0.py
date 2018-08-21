@@ -1,5 +1,6 @@
 import os
 import sys
+import urllib
 
 ROOT_DIR = "."
 EXCLUDE_LIST = [".git", "_Sidebar.md"]
