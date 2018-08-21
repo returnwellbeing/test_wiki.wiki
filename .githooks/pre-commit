@@ -6,8 +6,8 @@
 # it wants to stop the commit.
 #
 # To enable this hook, rename this file to "pre-commit".
-echo "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk\n"
-python ./.githooks/p0.py > ./_Sidebar.md
+
+python ./.githooks/gen_side_bar.py > ./_Sidebar.md
 
 git add ./_Sidebar.md
 
