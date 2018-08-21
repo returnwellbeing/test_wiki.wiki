@@ -7,7 +7,7 @@
 #
 # To enable this hook, rename this file to "pre-commit".
 echo "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk\n"
-python ./.git/hooks/p0.py > ./_Sidebar.md
+python ./.githooks/p0.py > ./_Sidebar.md
 
 git add ./_Sidebar.md
 
