@@ -3,7 +3,7 @@ import sys
 import urllib
 
 ROOT_DIR = "."
-EXCLUDE_LIST = [".git", "_Sidebar.md"]
+EXCLUDE_LIST = ["HOME.md", "home.md", ".git", "_Sidebar.md"]
 WIKI_URL = "https://github.com/returnwellbeing/test_wiki/wiki"
 
 def traversal(root_dir, depth):
@@ -50,5 +50,6 @@ def traversal(root_dir, depth):
     except PermissionErr:
         pass
 
+sys.stdout.write("[Home](https://github.com/returnwellbeing/test_wiki/wiki/Home)\n")
 
 traversal(ROOT_DIR, 0)
