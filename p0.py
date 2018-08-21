@@ -1,12 +1,8 @@
 import os
 import sys
-#workDir = os.path.abspath('.')
-workDir = '.'
-excludeDir = []
-excludeDir.append('.git')
 
 ROOT_DIR = "."
-EXCLUDE_LIST = [".git"]
+EXCLUDE_LIST = [".git", "_Sidebar.md"]
 WIKI_URL = "https://github.com/returnwellbeing/test_wiki/wiki"
 
 def traversal(root_dir, depth):

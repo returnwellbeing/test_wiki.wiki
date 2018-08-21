@@ -1,5 +1,4 @@
 * [Home](https://github.com/returnwellbeing/test_wiki/wiki/Home)
-* [_Sidebar](https://github.com/returnwellbeing/test_wiki/wiki/_Sidebar)
 * [zzzzzzzzzzzzz](https://github.com/returnwellbeing/test_wiki/wiki/zzzzzzzzzzzzz)
 * [faq]
 * [home]
