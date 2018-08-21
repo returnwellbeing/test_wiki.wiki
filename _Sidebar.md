@@ -7,6 +7,7 @@
 * [home]
 	* [fakehome]
 	* [realhome]
+* [.githooks]
 * [content]
 	* [level0]
 		* [floor1]
