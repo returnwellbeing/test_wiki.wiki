@@ -22,16 +22,18 @@ def traversal(root_dir, depth):
                 sub_dir_list.append(file_name)
                 continue
             
-            tmp, ext = os.path.splitext(file_name)
+            name, ext = os.path.splitext(file_name)
             if not (ext == ".md"):
                 continue
 
             for i in range(0,depth): sys.stdout.write("\t")
-            abs_url = WIKI_URL + file_path[1:]
+            #abs_url = WIKI_URL + file_path[1:]
+            abs_url = WIKI_URL + "/" + name
             urlencoding = abs_url
             
             #sys.stdout.write("* [" + file_name + "](" + WIKI_URL + urlencoding + ")\n")
-            sys.stdout.write("* [" + file_name + "](" + urlencoding + ")\n")
+            #sys.stdout.write("* [" + file_name + "](" + urlencoding + ")\n")
+            sys.stdout.write("* [" + name + "](" + urlencoding + ")\n")
 
         for sub_dir_name in sub_dir_list:
             sub_dir_path = os.path.join(root_dir, sub_dir_name)
@@ -41,6 +43,7 @@ def traversal(root_dir, depth):
             urlencoding = abs_url 
             #print '* [' + subdirname + '](WIKI_URL/' + urlencoding + ')'
             #sys.stdout.write("* [" + sub_dir_name + "](" + urlencoding + ")\n")
+            #name, ext = os.path.splitext(sub_dir_name)
             sys.stdout.write("* [" + sub_dir_name + "]\n")
 
             traversal(sub_dir_path, depth+1)

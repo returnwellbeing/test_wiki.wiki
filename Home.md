@@ -1,5 +1,6 @@
-* [Home.md](https://github.com/returnwellbeing/test_wiki/wiki/Home.md)
-* [_Sidebar.md](https://github.com/returnwellbeing/test_wiki/wiki/_Sidebar.md)
+* [Home](https://github.com/returnwellbeing/test_wiki/wiki/Home)
+* [_Sidebar](https://github.com/returnwellbeing/test_wiki/wiki/_Sidebar)
+* [zzzzzzzzzzzzz](https://github.com/returnwellbeing/test_wiki/wiki/zzzzzzzzzzzzz)
 * [faq]
 * [home]
 	* [fakehome]
@@ -8,9 +9,9 @@
 	* [level0]
 		* [floor1]
 		* [floor0]
-			* [teste.md](https://github.com/returnwellbeing/test_wiki/wiki/content/level0/floor0/teste.md)
-			* [testq.md](https://github.com/returnwellbeing/test_wiki/wiki/content/level0/floor0/testq.md)
-			* [testw.md](https://github.com/returnwellbeing/test_wiki/wiki/content/level0/floor0/testw.md)
+			* [teste](https://github.com/returnwellbeing/test_wiki/wiki/teste)
+			* [testq](https://github.com/returnwellbeing/test_wiki/wiki/testq)
+			* [testw](https://github.com/returnwellbeing/test_wiki/wiki/testw)
 	* [level1]
 		* [base2]
 		* [base0]
