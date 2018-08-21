@@ -31,7 +31,8 @@ def traversal(root_dir, depth):
             
             #sys.stdout.write("* [" + file_name + "](" + WIKI_URL + urlencoding + ")\n")
             #sys.stdout.write("* [" + file_name + "](" + urlencoding + ")\n")
-            sys.stdout.write("* [" + name + "](" + urlencoding + ")\n")
+            #sys.stdout.write("* [" + name + "](" + urlencoding + ")\n")
+            sys.stdout.write("* [" + name + "](" + encoded_url + ")\n")
 
         for sub_dir_name in sub_dir_list:
             sub_dir_path = os.path.join(root_dir, sub_dir_name)
